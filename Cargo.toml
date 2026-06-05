@@ -1,0 +1,12 @@
+[package]
+name = "solar-system-wallpaper"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.44"
+rand = "0.10.1"
+reqwest = { version = "0.13.4", features = ["blocking"] }
+resvg = "0.47.0"
+starfield = "0.12.1"
+svg = "0.18.0"
